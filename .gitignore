@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Local data/uploads (don't sync captured images/videos)
+uploads/
+Videos/
+temp/
+
+# Logs and environment
+npm-debug.log*
+.env

@@ -1,0 +1,95 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    background: #f5f5f5;
+    color: #222;
+}
+
+h1 {
+    margin-bottom: 18px;
+}
+
+.status {
+    padding: 10px 14px;
+    margin: 0 10px 10px 0;
+    border-radius: 8px;
+    display: inline-block;
+    min-width: 170px;
+}
+
+.connected {
+    background: #d4edda;
+    color: #155724;
+}
+
+.disconnected {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.disabled {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.controls {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.btn {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+.btn:disabled {
+    background: #a0a8b7;
+    cursor: default;
+}
+
+.btn.active {
+    background: #28a745;
+}
+
+.live-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    min-height: 320px;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+}
+
+.live-card.hidden {
+    display: none;
+}
+
+.live-image {
+    max-width: 100%;
+    max-height: 560px;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.placeholder {
+    margin-top: 12px;
+    color: #555;
+}

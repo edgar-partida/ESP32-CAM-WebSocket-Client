@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Speed-Master Dashboard</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <h1>🎥 Speed-Master Dashboard</h1>
+    <div class="controls">
+        <div class="row">
+            <div id="connectionStatus" class="status disconnected">ESP32 Estado: Desconectado</div>
+            <div id="captureModeStatus" class="status disabled">Modo: Deshabilitado</div>
+        </div>
+        <div class="row">
+            <button id="photoModeButton" class="btn" disabled>Modo Fotos</button>
+            <button id="videoModeButton" class="btn" disabled>Modo Video</button>
+            <button id="disabledModeButton" class="btn" disabled>Modo Deshabilitado</button>
+        </div>
+        <div class="row">
+            <button id="toggleLiveButton" class="btn" disabled>Mostrar en vivo</button>
+        </div>
+    </div>
+
+    <div id="liveCard" class="live-card hidden">
+        <img id="liveImage" class="live-image" alt="Vista en vivo del ESP32">
+    </div>
+    <div id="livePlaceholder" class="placeholder">Presiona "Mostrar en vivo" para comenzar la vista en vivo.</div>
+
+    <script src="/app.js"></script>
+</body>
+
+</html>
